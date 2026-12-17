@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js & Vercel
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/next-env.d.ts
+.vercel
+
+# Backend build
+backend/dist/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Testing & TypeScript
+coverage/
+*.tsbuildinfo
