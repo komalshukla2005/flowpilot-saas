@@ -11,6 +11,7 @@ import {
   Zap,
 } from "lucide-react";
 import { Logo } from "@/components/Logo";
+import { ScrollButton } from "@/components/ScrollButton";
 import { PLAN_LIST } from "@/lib/plans";
 
 export default function LandingPage() {
@@ -47,12 +48,18 @@ export default function LandingPage() {
         <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between px-4 py-3.5 sm:px-6 lg:px-10">
           <Logo href="/" />
           <nav className="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
-            <a href="#workflow" className="transition hover:text-indigo-600">
+            <ScrollButton
+              targetId="workflow"
+              className="cursor-pointer transition hover:text-indigo-600"
+            >
               How it works
-            </a>
-            <a href="#pricing" className="transition hover:text-indigo-600">
+            </ScrollButton>
+            <ScrollButton
+              targetId="pricing"
+              className="cursor-pointer transition hover:text-indigo-600"
+            >
               Pricing
-            </a>
+            </ScrollButton>
           </nav>
           <div className="flex items-center gap-2.5">
             <Link
@@ -102,12 +109,12 @@ export default function LandingPage() {
                 Create Free Account
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <a
-                href="#pricing"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 sm:w-auto"
+              <ScrollButton
+                targetId="pricing"
+                className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 sm:w-auto"
               >
                 View Plans
-              </a>
+              </ScrollButton>
             </div>
           </div>
 
@@ -336,14 +343,20 @@ export default function LandingPage() {
               </h3>
               <ul className="mt-4 space-y-2.5 text-xs text-slate-600">
                 <li>
-                  <a href="#workflow" className="transition hover:text-indigo-600">
+                  <ScrollButton
+                    targetId="workflow"
+                    className="cursor-pointer transition hover:text-indigo-600"
+                  >
                     How it Works
-                  </a>
+                  </ScrollButton>
                 </li>
                 <li>
-                  <a href="#pricing" className="transition hover:text-indigo-600">
+                  <ScrollButton
+                    targetId="pricing"
+                    className="cursor-pointer transition hover:text-indigo-600"
+                  >
                     Pricing Plans
-                  </a>
+                  </ScrollButton>
                 </li>
                 <li>
                   <Link
@@ -399,38 +412,27 @@ export default function LandingPage() {
               <ul className="mt-4 space-y-2 text-xs text-slate-600">
                 <li className="flex items-center gap-2">
                   <Check className="h-3.5 w-3.5 text-indigo-600" />
-                  Rotating JWT Access &amp; Refresh Auth
+                  Live Multi-Page Website Crawling
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="h-3.5 w-3.5 text-indigo-600" />
-                  Razorpay Test Mode &amp; Webhooks
+                  Automated Scheduled Monitoring
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="h-3.5 w-3.5 text-indigo-600" />
-                  Idempotent Agenda Background Queue
+                  0–100 Technical Health Scoring
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="h-3.5 w-3.5 text-indigo-600" />
-                  Gemini AI Report Recommendations
+                  AI-Powered Optimization Insights
                 </li>
               </ul>
             </div>
           </div>
 
-          <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-6 text-xs text-slate-500 sm:flex-row">
+          <div className="mt-12 flex flex-col items-center justify-between gap-2 border-t border-slate-200 pt-6 text-xs text-slate-500 sm:flex-row">
             <p>© 2026 FlowPilot. All rights reserved.</p>
-            <div className="flex flex-wrap items-center gap-2">
-              {["Next.js", "Tailwind CSS", "Express", "MongoDB", "Gemini AI"].map(
-                (tech) => (
-                  <span
-                    key={tech}
-                    className="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-medium text-slate-600"
-                  >
-                    {tech}
-                  </span>
-                )
-              )}
-            </div>
+            <p>Automated Website Audits &amp; AI Performance Monitoring</p>
           </div>
         </div>
       </footer>
