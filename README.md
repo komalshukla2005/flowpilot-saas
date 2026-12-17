@@ -121,7 +121,7 @@ npm run build
 
 ## Deployment Notes (Free Tier)
 - **Frontend (Vercel):** Set root directory to `frontend` and env var `NEXT_PUBLIC_API_URL=https://<your-backend-url>/api/v1`.
-- **Backend (Render / Railway):** Set root directory to `backend`, build command `npm install && npm run build`, start command `npm start`, and configure `MONGODB_URI` (Atlas M0), `FRONTEND_URL` (your Vercel URL), `JWT_ACCESS_SECRET`, `JWT_REFRESH_SECRET`, `GEMINI_API_KEY`, and `RAZORPAY_WEBHOOK_SECRET`.
+- **Backend (Render / Railway):** Set root directory to `backend`, build command `npm install --include=dev && npm run build`, start command `npm start`, and configure `MONGODB_URI` (Atlas M0), `FRONTEND_URL` (your Vercel URL), `JWT_ACCESS_SECRET`, `JWT_REFRESH_SECRET`, `GEMINI_API_KEY`, and `RAZORPAY_WEBHOOK_SECRET`.
 
 ---
 

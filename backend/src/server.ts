@@ -12,7 +12,7 @@ async function bootstrap() {
   const app = createApp();
   const server = app.listen(env.port, () => {
     console.log(
-      `[FlowPilot API] Listening on http://localhost:${env.port} (${env.nodeEnv})`
+      `[FlowPilot API] Listening on port ${env.port} (${env.nodeEnv})`
     );
   });
 
