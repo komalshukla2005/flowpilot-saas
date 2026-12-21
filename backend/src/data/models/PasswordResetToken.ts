@@ -8,6 +8,8 @@ export interface IPasswordResetToken extends Document {
   createdAt: Date;
 }
 
+// pasword code - 
+
 const passwordResetTokenSchema = new Schema<IPasswordResetToken>(
   {
     userId: {
